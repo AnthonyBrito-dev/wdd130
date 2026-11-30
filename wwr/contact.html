@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <meta name="description" content="This page contain the basic information about the company and a form">
+    <meta name="author" content="Anthony Rafael Brito Bravo">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/rafting-logo.jpg" alt="Rafting Site logo">
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="company-information">
+            <h1>Vortex Water</h1>
+            <p>Baños, Ecuador</p>
+            <p>+593958887452</p>
+            <p>accounting@vortex.water</p>
+        </div>
+
+        <div class="main-container">
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3989.7908469425806!2d-78.44449138364986!3d-0.21262656761036478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sec!4v1795905005482!5m2!1ses!2sec" width="400" height="300" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <form action="">
+                <div class="name">
+                    <label for="text">Name</label>
+                    <input type="text" name="name" id="name" placeholder="Luis Pereira">
+                </div>
+                <div class="email">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com">
+                </div>
+                <div class="message-purpose">
+                    <label for="message-purpose" id="message-purpose">Message Purpose</label>
+                    <div>
+                        <input type="radio" id="general-inquiry" name="general-inquiry" value="general-inquiry">
+                        <label for="general-inquiry">General Inquiry</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="reservation-question" name="reservation-question" value="reservation-question">
+                        <label for="reservation-question">Reservation Question</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="website-suggestion" name="website-suggestion" value="website-suggestion">
+                        <label for="website-suggestion">Website Suggestion</label>
+                    </div>
+                </div>
+                <div class="message">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" placeholder="Type Here"></textarea>
+                </div>
+                <div class="subscribe">
+                    <input type="checkbox" name="subscribe" id="subscribe">
+                    <label for="subscribe">Please subscribe me to the monthly newsletter</label>
+                </div>
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+
+        <section class="employes">
+            <h2>We Are Here to Serve You</h2>
+            <figure>
+                <img src="images/adventure-1.jpg" alt="Juan Perez">
+                <figcaption>Juan Perez</figcaption>
+            </figure>
+            <figure>
+                <img src="images/adventure-2.jpg" alt="Ana Solis">
+                <figcaption>Ana Solis</figcaption>
+            </figure>
+            <figure>
+                <img src="images/adventure-3.jpg" alt="Cristian Amado">
+                <figcaption>Cristian Amado</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 &#128187; Vortex Water &#128187; Anthony Brito</p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/"><img src="images/facebook.svg" alt="facebook"></a>
+            <a href="https://www.instagram.com/"><img src="images/instagram.svg" alt="instagram"></a>
+            <a href="https://www.linkedin.com/feed/"><img src="images/linkedin.svg" alt="linkedin"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>
