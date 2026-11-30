@@ -150,6 +150,7 @@ figure {
 
 figure img {
     max-width: 150px;
+    height: 8rem;
 }
 
 footer {
@@ -219,6 +220,7 @@ form .name,
 
 textarea {
     height: 5rem;
+    padding: 0.5rem;
 }
 
 .subscribe {
